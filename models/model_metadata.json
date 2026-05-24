@@ -1,0 +1,40 @@
+{
+  "feature_cols": [
+    "prev_month_expense",
+    "prev_2month_expense",
+    "rolling_avg_3m",
+    "monthly_budget",
+    "income",
+    "month",
+    "num_transactions",
+    "Food",
+    "Transport",
+    "Shopping",
+    "Entertainment",
+    "Health",
+    "Utilities",
+    "Education",
+    "Others"
+  ],
+  "categories": [
+    "Food",
+    "Transport",
+    "Shopping",
+    "Entertainment",
+    "Health",
+    "Utilities",
+    "Education",
+    "Others"
+  ],
+  "expense_metrics": {
+    "mae": 13.734257191782278,
+    "rmse": 17.29989902842762,
+    "r2": 0.9999789968476976
+  },
+  "savings_metrics": {
+    "mae": 9.799385545441262e-12,
+    "r2": 1.0
+  },
+  "training_samples": 1760,
+  "test_samples": 440
+}
